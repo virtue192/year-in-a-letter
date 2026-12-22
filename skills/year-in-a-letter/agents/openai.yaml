@@ -1,0 +1,4 @@
+interface:
+  display_name: "见字如年"
+  short_description: "从散落一年的对话和笔记里，写一封有细节、有判断的年终来信。"
+  default_prompt: "请用 $year-in-a-letter 回看今年我和你聊过的事，给我写一封私人年终信。"
